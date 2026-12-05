@@ -20,5 +20,5 @@ risk.cob - hierbei handelt es sich um ein in Cobol geschriebenes Programm, welch
 
 
 
-vectoradd.asm - ist ein Nasm code der zwei 4x1 zusammen zähl (Work in Progress) 
+vectoradd.asm - ist ein Nasm code der zwei 1x4 zusammen zähl (Work in Progress)
 
