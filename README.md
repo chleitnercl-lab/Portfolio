@@ -18,3 +18,7 @@ VarDiskonnt.R - ist ein R Programm um Discountzertifikate zu simulieren, deren V
 
 risk.cob - hierbei handelt es sich um ein in Cobol geschriebenes Programm, welches den Punktestand bei Risiko mit zählt.
 
+
+
+vectoradd.asm - ist ein Nasm code der zwei 4x1 zusammen zähl (Work in Progress) 
+
