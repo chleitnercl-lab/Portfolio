@@ -8,6 +8,10 @@ Dieses Portfolio, soll einen Überblick über meine Programmierkenntnisse geben.
 
 
 
+svm – In diesem Projekt werden synthetische Datensätze erzeugt und Support Vector Machines (SVMs) mit klassischen Kerneln und einem Quantenkernel hinsichtlich ihrer Klassifikationsleistung verglichen. 
+
+
+
 gradAnimation - ist eine Animation wie ein Neurales Netz lernt. Es wurde in OpenCv geschrieben.
 
 
